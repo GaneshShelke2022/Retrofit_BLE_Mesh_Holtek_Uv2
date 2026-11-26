@@ -1,0 +1,112 @@
+
+Linker Version 8.8.1.250507
+Input Object File: D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ
+Input Object File: D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\STARTUP1_L.OBJ
+
+Input Library File: C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB
+Input Library File: C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\v3_lmrsc.lib
+
+
+     Bank    Start     End      Length     Class    AvgIns    Name
+     00h     0000h     0000h    0001h      CODE               @code (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     0001h     0001h    0001h      CODE               @start (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     0002h     0038h    0037h      CODE               _apply_outputs (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     0039h     0058h    0020h      CODE               ___calculate_crc_constprop_2 (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     0059h     008dh    0035h      CODE               _receive_packet (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     008eh     00bdh    0030h      CODE               _send_packet (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     00beh     00e0h    0023h      CODE               _process_uart (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     00e1h     01e1h    0101h      CODE               _main (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     01e2h     01e4h    0003h      CODE               _CROM2PROM (CROM2PROM)
+     00h     0080h     0080h    0001h      DATA     69        @data_ra (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0081h     0081h    0001h      DATA     25        @data_rb (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0082h     0082h    0001h      DATA     12        @data_rc (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0083h     0083h    0001h      DATA     4         @data_rd (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0084h     0084h    0001h      DATA     2         @data_re (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0085h     0085h    0001h      DATA     3         @data_rf (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0086h     0086h    0001h      DATA     3         @data_rg (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     0087h     0087h    0001h      DATA     3         @data_rh (C:\Program Files\Holtek MCU Development Tools\HT-IDE3000V8.x\LIB\LIBHOLTEKGCC.LIB)
+     00h     00a6h     00a6h    0001h      DATA     5         @HCCINIT0_rx_pos (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     00a7h     00a7h    0001h      DATA     4         @HCCINIT0_rx_ready (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     00a8h     00abh    0004h      DATA     2         @HCCINIT0_relay_state (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     00ach     00afh    0004h      DATA     1.75      @HCCINIT0_sw_raw_prev (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     00b0h     00b3h    0004h      DATA     1         @HCCINIT0_rx_buf (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     00b4h     00b7h    0004h      DATA     1         @HCCINIT0_sw_pressed (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     00b8h     00bbh    0004h      DATA     1         @HCCINIT0_sw_debounce_cnt (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+
+     Local Sections
+
+     Bank    Start     End      Length     Class    AvgIns    Name
+     00h     00a6h     00a6h    0000h      LOCAL    0         @dummy (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     0092h     00a5h    0014h      LOCAL    3.15      _main (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     0088h     0088h    0000h      LOCAL    0         _Crom2Prom (CROM2PROM)
+     00h     0088h     0088h    0000h      LOCAL    0         _apply_outputs (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     008ah     008fh    0006h      LOCAL    1.5       _send_packet (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     0088h     0089h    0002h      LOCAL    3         ___calculate_crc_constprop_2 (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     008ah     008ah    0001h      LOCAL    2         _receive_packet (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+     00h     0090h     0091h    0002h      LOCAL    3         _process_uart (D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ)
+
+     Public Symbols Information
+     Address            Public by Name
+     01e3h              _Crom2Prom
+     01e2h              _Crom2PromNext
+     00e1h              _main
+     0080h              ra
+     0081h              rb
+     0082h              rc
+     0083h              rd
+     0084h              re
+     0085h              rf
+     0086h              rg
+     0087h              rh
+
+     Address            Public by Value
+     0080h              ra
+     0081h              rb
+     0082h              rc
+     0083h              rd
+     0084h              re
+     0085h              rf
+     0086h              rg
+     0087h              rh
+     00e1h              _main
+     01e2h              _Crom2PromNext
+     01e3h              _Crom2Prom
+
+
+ROM Usage Statistics
+     Size      Used     Percentage
+     2000h     01e5h    5%
+
+RAM Usage Statistics
+    Bank      Size      Used     Percentage
+     00h       0080h     003ch    46%
+     01h       0080h     0000h    0%
+     02h       0080h     0000h    0%
+     03h       0080h     0000h    0%
+     Total     0200h     003ch    11%
+
+Use Stack Count
+_main: 4
+
+Call Tree
+    @dummy
+        _main (0)
+            _Crom2Prom (1)
+            _apply_outputs (1)
+            _send_packet (1)
+                ___calculate_crc_constprop_2 (2)
+                    _Crom2Prom (3)
+                _Crom2Prom (2)
+            _receive_packet (1)
+                ___calculate_crc_constprop_2 (2)
+                    _Crom2Prom (3)
+            _process_uart (1)
+                _apply_outputs (2)
+                _send_packet (2)
+                    ___calculate_crc_constprop_2 (3)
+                        _Crom2Prom (4)
+                    _Crom2Prom (3)
+
+HLINK: Program entry point at section '@code' (address 0) of file 'D:\InputDeviceV3\Holtek Controller Program\retrofit_V2\RETROFIT_V2.OBJ'
+
+Total 0 error(s), Total 0 Warning(s)
